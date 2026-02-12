@@ -1,0 +1,12 @@
+{
+  "name": "alive-ok-mvp",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "infra/*"
+  ],
+  "scripts": {
+    "dev:api": "npm --workspace apps/api run dev",
+    "dev:desktop": "npm --workspace apps/desktop run dev"
+  }
+}

@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: alive_ok_postgres
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_USER: postgres
+      POSTGRES_DB: alive_ok
+    ports:
+      - "54322:5432"
+    volumes:
+      - alive_ok_pg:/var/lib/postgresql/data
+volumes:
+  alive_ok_pg:
